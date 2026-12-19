@@ -1,0 +1,157 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:52:39,705 [    INFO] Validating 125 files
+2026-12-19 12:52:51,887 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:52,661 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:53,086 [    INFO] [1/125] sub-174423cell10q6a-900-700filter-widescan/sub-174423cell10q6a-900-700filter-widescan_ses-20220602T174423_image.nwb: 1 issue
+2026-12-19 12:52:53,309 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:53,530 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:53,690 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:53,843 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:53,856 [    INFO] [2/125] sub-040732cell5-JF525/sub-040732cell5-JF525_ses-20220729T040732_image.nwb: 1 issue
+2026-12-19 12:52:54,107 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:54,388 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:52:54,480 [    INFO] [3/125] sub-175739cell17q6a-900-700filter/sub-175739cell17q6a-900-700filter_ses-20220602T175739_image.nwb: 1 issue
+2026-12-19 12:52:54,708 [    INFO] [4/125] sub-194948cell28/sub-194948cell28_ses-20220528T194948_image.nwb: 1 issue
+2026-12-19 12:52:54,856 [    INFO] [5/125] sub-042135cell12-JF525/sub-042135cell12-JF525_ses-20220729T042135_image.nwb: 1 issue
+2026-12-19 12:52:55,028 [    INFO] [6/125] sub-052457cell19-JF585/sub-052457cell19-JF585_ses-20220729T052457_image.nwb: 1 issue
+2026-12-19 12:52:55,257 [    INFO] [7/125] sub-180153cell19q6a-900-700filter/sub-180153cell19q6a-900-700filter_ses-20220602T180153_image.nwb: 1 issue
+2026-12-19 12:52:55,542 [    INFO] [8/125] sub-234136cell18-spiral-hp/sub-234136cell18-spiral-hp_ses-20220505T234136_image.nwb: 1 issue
+2026-12-19 12:52:56,765 [    INFO] [9/125] sub-212056cell3-spiral-hp/sub-212056cell3-spiral-hp_ses-20220505T212056_image.nwb: 1 issue
+2026-12-19 12:52:57,421 [    INFO] [10/125] sub-174033cell9q6a-900-700filter-widescan/sub-174033cell9q6a-900-700filter-widescan_ses-20220602T174033_image.nwb: 1 issue
+2026-12-19 12:52:58,029 [    INFO] [11/125] sub-125456JEDI-cell1-hp/sub-125456JEDI-cell1-hp_ses-20220617T125456_image.nwb: 1 issue
+2026-12-19 12:52:58,198 [    INFO] [12/125] sub-225951cell12-spiral-hp/sub-225951cell12-spiral-hp_ses-20220505T225951_image.nwb: 1 issue
+2026-12-19 12:52:58,479 [    INFO] [13/125] sub-040245cell3-JF525/sub-040245cell3-JF525_ses-20220729T040245_image.nwb: 1 issue
+2026-12-19 12:52:58,561 [    INFO] [14/125] sub-181826cell17-850/sub-181826cell17-850_ses-20220601T181826_image.nwb: 1 issue
+2026-12-19 12:52:58,776 [    INFO] [15/125] sub-173717cell8q6a-900-700filter/sub-173717cell8q6a-900-700filter_ses-20220602T173717_image.nwb: 1 issue
+2026-12-19 12:52:59,177 [    INFO] [16/125] sub-180223cell12-850/sub-180223cell12-850_ses-20220601T180223_image.nwb: 1 issue
+2026-12-19 12:53:00,343 [    INFO] [17/125] sub-192258cell13/sub-192258cell13_ses-20220528T192258_image.nwb: 1 issue
+2026-12-19 12:53:00,847 [    INFO] [18/125] sub-194747cell27/sub-194747cell27_ses-20220528T194747_image.nwb: 1 issue
+2026-12-19 12:53:01,699 [    INFO] [19/125] sub-052253cell18-JF585/sub-052253cell18-JF585_ses-20220729T052253_image.nwb: 1 issue
+2026-12-19 12:53:01,800 [    INFO] [20/125] sub-182358cell21-850/sub-182358cell21-850_ses-20220601T182358_image.nwb: 1 issue
+2026-12-19 12:53:02,119 [    INFO] [21/125] sub-221656cell8-spiral-hp/sub-221656cell8-spiral-hp_ses-20220505T221656_image.nwb: 1 issue
+2026-12-19 12:53:02,344 [    INFO] [22/125] sub-173236cell7q6a-900-700filter/sub-173236cell7q6a-900-700filter_ses-20220602T173236_image.nwb: 1 issue
+2026-12-19 12:53:02,350 [    INFO] [23/125] sub-174626cell11q6a-900-700filter/sub-174626cell11q6a-900-700filter_ses-20220602T174626_image.nwb: 1 issue
+2026-12-19 12:53:02,701 [    INFO] [24/125] sub-045752cell4-JF585/sub-045752cell4-JF585_ses-20220729T045752_image.nwb: 1 issue
+2026-12-19 12:53:03,944 [    INFO] [25/125] sub-193018cell17/sub-193018cell17_ses-20220528T193018_image.nwb: 1 issue
+2026-12-19 12:53:04,614 [    INFO] [26/125] sub-230728cell13-spiral-hp/sub-230728cell13-spiral-hp_ses-20220505T230728_image.nwb: 1 issue
+2026-12-19 12:53:05,330 [    INFO] [27/125] sub-194436cell25/sub-194436cell25_ses-20220528T194436_image.nwb: 1 issue
+2026-12-19 12:53:05,362 [    INFO] [28/125] sub-194614cell26/sub-194614cell26_ses-20220528T194614_image.nwb: 1 issue
+2026-12-19 12:53:05,496 [    INFO] [29/125] sub-175154cell14q6a-900-700filter/sub-175154cell14q6a-900-700filter_ses-20220602T175154_image.nwb: 1 issue
+2026-12-19 12:53:05,785 [    INFO] [30/125] sub-194148cell22/sub-194148cell22_ses-20220528T194148_image.nwb: 1 issue
+2026-12-19 12:53:06,145 [    INFO] [31/125] sub-194011cell22/sub-194011cell22_ses-20220528T194011_image.nwb: 1 issue
+2026-12-19 12:53:06,168 [    INFO] [32/125] sub-051236cell11-JF585/sub-051236cell11-JF585_ses-20220729T051236_image.nwb: 1 issue
+2026-12-19 12:53:07,751 [    INFO] [33/125] sub-043215cell18-JF525/sub-043215cell18-JF525_ses-20220729T043215_image.nwb: 1 issue
+2026-12-19 12:53:08,291 [    INFO] [34/125] sub-040532cell4-JF525/sub-040532cell4-JF525_ses-20220729T040532_image.nwb: 1 issue
+2026-12-19 12:53:08,869 [    INFO] [35/125] sub-172658cell5q6a-900-700filter/sub-172658cell5q6a-900-700filter_ses-20220602T172658_image.nwb: 1 issue
+2026-12-19 12:53:09,262 [    INFO] [36/125] sub-174815cell12q6a-900-700filter/sub-174815cell12q6a-900-700filter_ses-20220602T174815_image.nwb: 1 issue
+2026-12-19 12:53:09,349 [    INFO] [37/125] sub-173014cell6q6a-900-700filter/sub-173014cell6q6a-900-700filter_ses-20220602T173014_image.nwb: 1 issue
+2026-12-19 12:53:09,426 [    INFO] [38/125] sub-193902cell21/sub-193902cell21_ses-20220528T193902_image.nwb: 1 issue
+2026-12-19 12:53:09,755 [    INFO] [39/125] sub-192844cell16/sub-192844cell16_ses-20220528T192844_image.nwb: 1 issue
+2026-12-19 12:53:09,802 [    INFO] [40/125] sub-175948cell18q6a-900-700filter/sub-175948cell18q6a-900-700filter_ses-20220602T175948_image.nwb: 1 issue
+2026-12-19 12:53:11,359 [    INFO] [41/125] sub-173739cell8/sub-173739cell8_ses-20220601T173739_image.nwb: 1 issue
+2026-12-19 12:53:11,873 [    INFO] [42/125] sub-171758cell3/sub-171758cell3_ses-20220601T171758_image.nwb: 1 issue
+2026-12-19 12:53:12,424 [    INFO] [43/125] sub-051434cell12-JF585/sub-051434cell12-JF585_ses-20220729T051434_image.nwb: 1 issue
+2026-12-19 12:53:12,719 [    INFO] [44/125] sub-232203cell15-spiral-hp/sub-232203cell15-spiral-hp_ses-20220505T232203_image.nwb: 1 issue
+2026-12-19 12:53:13,164 [    INFO] [45/125] sub-042702cell15-JF525/sub-042702cell15-JF525_ses-20220729T042702_image.nwb: 1 issue
+2026-12-19 12:53:13,280 [    INFO] [46/125] sub-214313cell5-spiral-hp/sub-214313cell5-spiral-hp_ses-20220505T214313_image.nwb: 1 issue
+2026-12-19 12:53:13,536 [    INFO] [47/125] sub-052122cell17-JF585/sub-052122cell17-JF585_ses-20220729T052122_image.nwb: 1 issue
+2026-12-19 12:53:13,610 [    INFO] [48/125] sub-175822cell10-850/sub-175822cell10-850_ses-20220601T175822_image.nwb: 1 issue
+2026-12-19 12:53:15,064 [    INFO] [49/125] sub-215344cell6-spiral-hp-lastwaslp/sub-215344cell6-spiral-hp-lastwaslp_ses-20220505T215344_image.nwb: 1 issue
+2026-12-19 12:53:15,490 [    INFO] [50/125] sub-130515JEDI-cell4-hp/sub-130515JEDI-cell4-hp_ses-20220617T130515_image.nwb: 1 issue
+2026-12-19 12:53:16,088 [    INFO] [51/125] sub-171424cell3q6a-900-700filter/sub-171424cell3q6a-900-700filter_ses-20220602T171424_image.nwb: 1 issue
+2026-12-19 12:53:16,186 [    INFO] [52/125] sub-045357cell2-JF585/sub-045357cell2-JF585_ses-20220729T045357_image.nwb: 1 issue
+2026-12-19 12:53:16,930 [    INFO] [53/125] sub-045617cell3-JF585/sub-045617cell3-JF585_ses-20220729T045617_image.nwb: 1 issue
+2026-12-19 12:53:16,951 [    INFO] [54/125] sub-050001cell5-JF585/sub-050001cell5-JF585_ses-20220729T050001_image.nwb: 1 issue
+2026-12-19 12:53:17,078 [    INFO] [55/125] sub-041345cell8-JF525/sub-041345cell8-JF525_ses-20220729T041345_image.nwb: 1 issue
+2026-12-19 12:53:17,489 [    INFO] [56/125] sub-051735cell14-JF585/sub-051735cell14-JF585_ses-20220729T051735_image.nwb: 1 issue
+2026-12-19 12:53:18,705 [    INFO] [57/125] sub-042003cell11-JF525/sub-042003cell11-JF525_ses-20220729T042003_image.nwb: 1 issue
+2026-12-19 12:53:19,058 [    INFO] [58/125] sub-193253cell18/sub-193253cell18_ses-20220528T193253_image.nwb: 1 issue
+2026-12-19 12:53:19,766 [    INFO] [59/125] sub-043443cell19-JF525/sub-043443cell19-JF525_ses-20220729T043443_image.nwb: 1 issue
+2026-12-19 12:53:19,928 [    INFO] [60/125] sub-173459cell7/sub-173459cell7_ses-20220601T173459_image.nwb: 1 issue
+2026-12-19 12:53:20,434 [    INFO] [61/125] sub-223220cell10-spiral-hp/sub-223220cell10-spiral-hp_ses-20220505T223220_image.nwb: 1 issue
+2026-12-19 12:53:20,661 [    INFO] [62/125] sub-041544cell9-JF525/sub-041544cell9-JF525_ses-20220729T041544_image.nwb: 1 issue
+2026-12-19 12:53:20,810 [    INFO] [63/125] sub-224547cell11-spiral-hp/sub-224547cell11-spiral-hp_ses-20220505T224547_image.nwb: 1 issue
+2026-12-19 12:53:20,975 [    INFO] [64/125] sub-172042cell4-donut/sub-172042cell4-donut_ses-20220601T172042_image.nwb: 1 issue
+2026-12-19 12:53:22,424 [    INFO] [65/125] sub-052612cell20-JF585/sub-052612cell20-JF585_ses-20220729T052612_image.nwb: 1 issue
+2026-12-19 12:53:22,431 [    INFO] [66/125] sub-051125cell10-JF585/sub-051125cell10-JF585_ses-20220729T051125_image.nwb: 1 issue
+2026-12-19 12:53:23,235 [    INFO] [67/125] sub-131129JEDI-cell7-hp/sub-131129JEDI-cell7-hp_ses-20220617T131129_image.nwb: 1 issue
+2026-12-19 12:53:23,629 [    INFO] [68/125] sub-050912cell9-JF585/sub-050912cell9-JF585_ses-20220729T050912_image.nwb: 1 issue
+2026-12-19 12:53:23,945 [    INFO] [69/125] sub-050140cell6-JF585/sub-050140cell6-JF585_ses-20220729T050140_image.nwb: 1 issue
+2026-12-19 12:53:24,096 [    INFO] [70/125] sub-051555cell13-JF585/sub-051555cell13-JF585_ses-20220729T051555_image.nwb: 1 issue
+2026-12-19 12:53:24,223 [    INFO] [71/125] sub-171429cell2/sub-171429cell2_ses-20220601T171429_image.nwb: 1 issue
+2026-12-19 12:53:24,546 [    INFO] [72/125] sub-231949cell15-spiral-hp/sub-231949cell15-spiral-hp_ses-20220505T231949_image.nwb: 1 issue
+2026-12-19 12:53:25,976 [    INFO] [73/125] sub-191123cell9-06/sub-191123cell9-06_ses-20220528T191123_image.nwb: 1 issue
+2026-12-19 12:53:26,181 [    INFO] [74/125] sub-180941cell14-850/sub-180941cell14-850_ses-20220601T180941_image.nwb: 1 issue
+2026-12-19 12:53:26,657 [    INFO] [75/125] sub-192626cell15/sub-192626cell15_ses-20220528T192626_image.nwb: 1 issue
+2026-12-19 12:53:27,364 [    INFO] [76/125] sub-220619cell7-spiral-hp/sub-220619cell7-spiral-hp_ses-20220505T220619_image.nwb: 1 issue
+2026-12-19 12:53:27,596 [    INFO] [77/125] sub-233514cell17-spiral-hp/sub-233514cell17-spiral-hp_ses-20220505T233514_image.nwb: 1 issue
+2026-12-19 12:53:27,858 [    INFO] [78/125] sub-130657JEDI-cell5-hp/sub-130657JEDI-cell5-hp_ses-20220617T130657_image.nwb: 1 issue
+2026-12-19 12:53:27,967 [    INFO] [79/125] sub-182027cell18-850/sub-182027cell18-850_ses-20220601T182027_image.nwb: 1 issue
+2026-12-19 12:53:28,167 [    INFO] [80/125] sub-042509cell14-JF525/sub-042509cell14-JF525_ses-20220729T042509_image.nwb: 1 issue
+2026-12-19 12:53:29,605 [    INFO] [81/125] sub-043030cell17-JF525/sub-043030cell17-JF525_ses-20220729T043030_image.nwb: 1 issue
+2026-12-19 12:53:29,691 [    INFO] [82/125] sub-193740cell20/sub-193740cell20_ses-20220528T193740_image.nwb: 1 issue
+2026-12-19 12:53:30,261 [    INFO] [83/125] sub-052019cell16-JF585/sub-052019cell16-JF585_ses-20220729T052019_image.nwb: 1 issue
+2026-12-19 12:53:31,051 [    INFO] [84/125] sub-180048cell11-850/sub-180048cell11-850_ses-20220601T180048_image.nwb: 1 issue
+2026-12-19 12:53:31,226 [    INFO] [85/125] sub-194333cell24/sub-194333cell24_ses-20220528T194333_image.nwb: 1 issue
+2026-12-19 12:53:31,337 [    INFO] [86/125] sub-172721cell5/sub-172721cell5_ses-20220601T172721_image.nwb: 1 issue
+2026-12-19 12:53:31,496 [    INFO] [87/125] sub-180757cell21q6a-900-700filter/sub-180757cell21q6a-900-700filter_ses-20220602T180757_image.nwb: 1 issue
+2026-12-19 12:53:31,706 [    INFO] [88/125] sub-042325cell13-JF525/sub-042325cell13-JF525_ses-20220729T042325_image.nwb: 1 issue
+2026-12-19 12:53:33,327 [    INFO] [89/125] sub-232830cell16-spiral-hp/sub-232830cell16-spiral-hp_ses-20220505T232830_image.nwb: 1 issue
+2026-12-19 12:53:33,376 [    INFO] [90/125] sub-181229cell15-850/sub-181229cell15-850_ses-20220601T181229_image.nwb: 1 issue
+2026-12-19 12:53:33,835 [    INFO] [91/125] sub-131957JEDI-cell10-hp/sub-131957JEDI-cell10-hp_ses-20220617T131957_image.nwb: 1 issue
+2026-12-19 12:53:34,692 [    INFO] [92/125] sub-182238cell20-850/sub-182238cell20-850_ses-20220601T182238_image.nwb: 1 issue
+2026-12-19 12:53:35,009 [    INFO] [93/125] sub-171945cell4q6a-900-700filter/sub-171945cell4q6a-900-700filter_ses-20220602T171945_image.nwb: 1 issue
+2026-12-19 12:53:35,236 [    INFO] [94/125] sub-130854JEDI-cell6-hp/sub-130854JEDI-cell6-hp_ses-20220617T130854_image.nwb: 1 issue
+2026-12-19 12:53:35,238 [    INFO] [95/125] sub-051832cell15-JF585/sub-051832cell15-JF585_ses-20220729T051832_image.nwb: 1 issue
+2026-12-19 12:53:35,386 [    INFO] [96/125] sub-042827cell16-JF525/sub-042827cell16-JF525_ses-20220729T042827_image.nwb: 1 issue
+2026-12-19 12:53:37,284 [    INFO] [97/125] sub-052712cell21-JF585/sub-052712cell21-JF585_ses-20220729T052712_image.nwb: 1 issue
+2026-12-19 12:53:37,441 [    INFO] [98/125] sub-192447cell14/sub-192447cell14_ses-20220528T192447_image.nwb: 1 issue
+2026-12-19 12:53:37,883 [    INFO] [99/125] sub-231318cell14-spiral-hp/sub-231318cell14-spiral-hp_ses-20220505T231318_image.nwb: 1 issue
+2026-12-19 12:53:38,369 [    INFO] [100/125] sub-041812cell10-JF525/sub-041812cell10-JF525_ses-20220729T041812_image.nwb: 1 issue
+2026-12-19 12:53:39,245 [    INFO] [101/125] sub-130028JEDI-cell2-hp-roifix/sub-130028JEDI-cell2-hp-roifix_ses-20220617T130028_image.nwb: 1 issue
+2026-12-19 12:53:39,428 [    INFO] [102/125] sub-181504cell16-850/sub-181504cell16-850_ses-20220601T181504_image.nwb: 1 issue
+2026-12-19 12:53:39,589 [    INFO] [103/125] sub-175024cell13q6a-900-700filter/sub-175024cell13q6a-900-700filter_ses-20220602T175024_image.nwb: 1 issue
+2026-12-19 12:53:39,639 [    INFO] [104/125] sub-191342cell10/sub-191342cell10_ses-20220528T191342_image.nwb: 1 issue
+2026-12-19 12:53:41,048 [    INFO] [105/125] sub-173912cell9q6a-900-700filter/sub-173912cell9q6a-900-700filter_ses-20220602T173912_image.nwb: 1 issue
+2026-12-19 12:53:41,145 [    INFO] [106/125] sub-180301cell20q6a-900-700filter/sub-180301cell20q6a-900-700filter_ses-20220602T180301_image.nwb: 1 issue
+2026-12-19 12:53:41,652 [    INFO] [107/125] sub-041154cell7-JF525/sub-041154cell7-JF525_ses-20220729T041154_image.nwb: 1 issue
+2026-12-19 12:53:41,995 [    INFO] [108/125] sub-040926cell6-JF525/sub-040926cell6-JF525_ses-20220729T040926_image.nwb: 1 issue
+2026-12-19 12:53:42,635 [    INFO] [109/125] sub-213111cell4-spiral-hp/sub-213111cell4-spiral-hp_ses-20220505T213111_image.nwb: 1 issue
+2026-12-19 12:53:43,084 [    INFO] [110/125] sub-050428cell8-JF585/sub-050428cell8-JF585_ses-20220729T050428_image.nwb: 1 issue
+2026-12-19 12:53:43,224 [    INFO] [111/125] sub-173028cell6/sub-173028cell6_ses-20220601T173028_image.nwb: 1 issue
+2026-12-19 12:53:43,417 [    INFO] [112/125] sub-191717cell11/sub-191717cell11_ses-20220528T191717_image.nwb: 1 issue
+2026-12-19 12:53:44,715 [    INFO] [113/125] sub-043629cell20-JF525/sub-043629cell20-JF525_ses-20220729T043629_image.nwb: 1 issue
+2026-12-19 12:53:44,772 [    INFO] [114/125] sub-222645cell9-spiral-hp/sub-222645cell9-spiral-hp_ses-20220505T222645_image.nwb: 1 issue
+2026-12-19 12:53:45,092 [    INFO] [115/125] sub-175631cell9-850/sub-175631cell9-850_ses-20220601T175631_image.nwb: 1 issue
+2026-12-19 12:53:45,606 [    INFO] [116/125] sub-180730cell13-850/sub-180730cell13-850_ses-20220601T180730_image.nwb: 1 issue
+2026-12-19 12:53:46,302 [    INFO] [117/125] sub-050304cell7-JF585/sub-050304cell7-JF585_ses-20220729T050304_image.nwb: 1 issue
+2026-12-19 12:53:46,507 [    INFO] [118/125] sub-192048cell12/sub-192048cell12_ses-20220528T192048_image.nwb: 1 issue
+2026-12-19 12:53:46,658 [    INFO] [119/125] sub-035955cell2-JF525/sub-035955cell2-JF525_ses-20220729T035955_image.nwb: 1 issue
+2026-12-19 12:53:46,916 [    INFO] [120/125] sub-175355cell15q6a-900-700filter/sub-175355cell15q6a-900-700filter_ses-20220602T175355_image.nwb: 1 issue
+2026-12-19 12:53:48,081 [    INFO] [121/125] sub-043814cell21-JF525/sub-043814cell21-JF525_ses-20220729T043814_image.nwb: 1 issue
+2026-12-19 12:53:48,316 [    INFO] [122/125] sub-215248cell6-spiral-hp/sub-215248cell6-spiral-hp_ses-20220505T215248_image.nwb: 1 issue
+2026-12-19 12:53:48,334 [    INFO] [123/125] sub-170507cell2q6a-900/sub-170507cell2q6a-900_ses-20220602T170507_image.nwb: 1 issue
+2026-12-19 12:53:48,926 [    INFO] [124/125] sub-131759JEDI-cell9-hp/sub-131759JEDI-cell9-hp_ses-20220617T131759_image.nwb: 1 issue
+2026-12-19 12:53:49,468 [    INFO] [125/125] sub-193530cell19/sub-193530cell19_ses-20220528T193530_image.nwb: 1 issue
+2026-12-19 12:53:51,034 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 250
+By severity:
+  WARNING: 125
+  INFO: 125
+By validator:
+  dandi: 125
+  nwbinspector: 125
+By standard:
+  DANDI-LAYOUT: 125
+  N/A: 125
+2026-12-19 12:53:51,035 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.52.37Z-3846.log
+2026-12-19 12:53:51,931 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.53.51Z-32342.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
